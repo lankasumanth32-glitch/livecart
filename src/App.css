@@ -86,15 +86,8 @@ body{
 }
 /* container */
 .um-container{
-
-    background:#ffffff;
-
-    border-radius:20px;
-
-    padding:35px;
-
-    box-shadow:0 15px 35px rgba(0,0,0,.08);
-
+    background: var(--card-bg);
+    color: var(--text-color);
 }
 /* title */
 .um-title{
@@ -108,6 +101,9 @@ body{
 }
 /* Search */
 .um-search-input{
+background: var(--card-bg);
+    color: var(--text-color);
+    border:1px solid #555;
 
     width:380px;
 
@@ -132,7 +128,7 @@ body{
     border-color:#2563eb;
 
 }   
-/* Table */
+/* Tablecode */
 .um-table{
 
     width:100%;
@@ -321,7 +317,7 @@ button:hover{
     cursor:pointer;
 
     transition:.3s;
-
+margin-right: 20px;
 }
 
 .dash-menu-btn:hover{
@@ -485,6 +481,9 @@ color:#1f2937;
 }
 .search-container{
     margin-bottom:24px;
+      background: var(--card-bg);
+    color: var(--text-color);
+    border:1px solid #555;
 }
 .um-stats{
     display:grid;
@@ -539,7 +538,7 @@ color:#1f2937;
 }
 
 .um-search-wrapper{
-    margin:24px 0;
+     background: transparent;
 }
 
 .um-stats{
@@ -737,7 +736,9 @@ color:#1f2937;
 }
 .dash-topbar{
     background:#FFFFFF;
-
+ display:flex;
+    align-items:center;
+    gap:20px;
     border-bottom:1px solid #E2E8F0;
 }
 .card-icon{
@@ -771,4 +772,237 @@ color:#1f2937;
     font-weight:700;
 
     color:#1e293b;
+}
+
+
+
+
+
+.dark .modal-content{
+    background:#1e293b;
+    color:white;
+}
+
+
+.dark .search-input::placeholder{
+    color:#999;
+}
+
+
+.dark button{
+    color:white;
+}
+
+.dark .dashboard-card{
+    background:#1e293b;
+    color:white;
+}
+
+.dark .dashboard-card h2{
+    color:white;
+}
+
+.dark .dashboard-card h4{
+    color:#cbd5e1;
+}
+
+.dark .card-value{
+    color:white;
+}
+
+
+
+.dark table{
+    background:#1e293b;
+}
+
+.dark tbody tr{
+    background:#1e293b;
+}
+
+.dark tbody td{
+    color:white;
+}
+
+.dark tbody tr:hover{
+    background:#334155;
+}
+
+
+
+
+
+
+
+
+
+.profile-header{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.profile-avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    font-weight:bold;
+}
+S
+.profile-details{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.profile-item{
+    padding:15px;
+    border-radius:10px;
+  
+     background:var(--card-bg);
+    color:var(--text-color);
+}
+
+.profile-item strong{
+    display:block;
+    margin-bottom:8px;
+}
+
+.edit-profile-btn{
+    margin-top:25px;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+     opacity:.9;
+}
+
+
+
+
+
+
+/*
+   DARK MODE
+ */
+
+.dash-layout.dark{
+    background:#0f172a;
+    color:#f8fafc;
+}
+
+.dash-layout.dark .dash-sidebar{
+    background:#1e293b;
+}
+
+.dash-layout.dark .dash-header{
+    background:#1e293b;
+    color:white;
+}
+
+.dash-layout.dark .dash-content{
+    background:#0f172a;
+}
+
+.dash-layout.dark .dashboard-card,
+.dash-layout.dark .dashboard-box,
+.dash-layout.dark .welcome-card,
+.dash-layout.dark .stat-card,
+.dash-layout.dark .user-table,
+.dash-layout.dark table{
+    background:#1e293b;
+    color:white;
+}
+.dark .user-name {
+  color: white;
+}
+
+.dark .user-name:hover {
+  color: #60a5fa;
+}
+.dark tbody a{
+    color:white;
+}
+
+.dark tbody a:hover{
+    color:#60a5fa;
+}
+
+.dash-layout.dark h1,
+.dash-layout.dark h2,
+.dash-layout.dark h3,
+.dash-layout.dark h4,
+.dash-layout.dark p,
+.dash-layout.dark td,
+.dash-layout.dark th,
+.dash-layout.dark li{
+    color:white;
+}
+
+.dash-layout.dark .profile-info h4,
+.dash-layout.dark .profile-info p{
+    color:white;
+}
+
+.dash-layout.dark input{
+    background:#334155;
+    color:white;
+    border:1px solid #475569;
+}
+
+.dash-layout.dark .dash-link{
+    color:#cbd5e1;
+}
+
+.dash-layout.dark .dash-link.active{
+    background:#2563eb;
+    color:white;
+}
+
+/* Theme Button */
+
+.theme-btn{
+    margin-left:auto;
+    margin-right:20px;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    background:#2563eb;
+    color:white;
+    transition:.3s;
+}
+
+.theme-btn:hover{
+    opacity:.9;
+}
+
+
+
+
+
+
+.um-table tbody tr{
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.um-table tbody tr:hover{
+    background-color: #eef4ff;
+    transform: scale(1.01);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.dark .um-table tbody tr:hover{
+    background-color: #2b3448;
 }

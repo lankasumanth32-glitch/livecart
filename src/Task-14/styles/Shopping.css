@@ -24,8 +24,8 @@
 
 .product-card{
 
-    background:white;
-
+    background: var(--card-bg);
+    color: var(--text-color);
     border-radius:18px;
 
     overflow:hidden;
@@ -38,6 +38,10 @@
 
     text-align:center;
 
+}
+.dark .product-card{
+    background:#1e293b;
+    color:white;
 }
 
 .product-card:hover{
@@ -142,8 +146,8 @@
 
 .cart-container{
 
-    background:#fff;
-
+    background: var(--card-bg);
+    color: var(--text-color);
     padding:20px;
 
     border-radius:18px;
@@ -156,7 +160,7 @@
 
 }
 
-.cart-container h2{
+.cart-container h1{
 
     margin-bottom:20px;
 
@@ -515,6 +519,11 @@
 
 }
 
+.dark .cart{
+    background:#1e293b;
+    color:white;
+}
+
 }
 .cart-count{
 
@@ -538,6 +547,10 @@
     align-items:center;
     z-index:1000;
 } 
+.dark .modal-content{
+    background: var(--card-bg);
+    color: var(--text-color);
+}
 .modal{
     width:420px;
     background:#fff;
@@ -608,4 +621,88 @@
   border-radius: 8px;
   font-size: 18px;
   font-weight: bold;
+}
+
+.dark .search-input{
+    background:#334155;
+    color:white;
+    border:1px solid #475569;
+}
+
+.dark .search-input::placeholder{
+    color:#cbd5e1;
+}
+.dark button{
+    color:white;
+}
+.dark .product-title{
+    color:white;
+}
+
+.dark .product-price{
+    color:#4ade80;
+}
+
+.dark .rating{
+    color:#facc15;
+}
+.dark .shopping-container{
+    background:#0f172a;
+}
+
+
+.dark .search-container{
+    background:#1e293b;
+}
+
+.dark .search-container input{
+    background:#334155;
+    color:white;
+    border:1px solid #475569;
+}
+
+.dark .search-container input::placeholder{
+    color:#cbd5e1;
+}
+
+
+
+
+.dark .search-input{
+    background:#334155;
+    color:white;
+}
+
+
+
+.dark .cart{
+    background:#1e293b;
+    color:white;
+}
+
+.dark .cart h2{
+    color:white;
+}
+
+.dark .cart p{
+    color:#cbd5e1;
+}
+
+.dark .cart-item{
+    background:#334155;
+}
+
+/* Top Shopping Cart Header */
+.dark .shopping-header {
+  background-color: #1e293b;
+  color: white;
+  border: 1px solid #334155;
+}
+
+.dark .shopping-header h2 {
+  color: white;
+}
+
+.dark .shopping-header svg {
+  color: #60a5fa;
 }

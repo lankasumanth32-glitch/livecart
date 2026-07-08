@@ -1,16 +1,17 @@
-import { useState } from "react";
+import { useState, useContext } from "react";
+
 import { NavLink, Outlet } from "react-router-dom";
+import { ThemeContext } from "../context/ThemeContext";
 
 const DashboardLayout = () => {
   const [isSidebarOpen, setIsSidebarOpen] = useState(true);
-
+const { theme, toggleTheme } = useContext(ThemeContext);
   return (  
-    <div className="dash-layout">
+    <div className={`dash-layout ${theme}`}>
       {/* Sidebar */}
-      <aside
-        className={`dash-sidebar ${isSidebarOpen ? "open" : "closed"}`}
-      >
-        <div className="dash-logo">
+<aside
+className={`dash-sidebar ${isSidebarOpen ? "open" : "closed"} ${theme}`}
+>        <div className="dash-logo">
           <div className="dash-logo-icon">WT</div>
           <h2>Web Traffic</h2>
         </div>
@@ -73,16 +74,23 @@ const DashboardLayout = () => {
 
       {/* Main */}
       <div className="dash-main">
-        <header className="dash-header">
+      <header className={`dash-header ${theme}`}>
           <button
   className="dash-menu-btn"
   onClick={() => setIsSidebarOpen(!isSidebarOpen)}
 >
-  ☰
+  ☰   
 </button>
 
-          <h2>User Management Dashboard</h2>
-
+          <h2> User Management Dashboard</h2>
+<button
+  className="theme-btn"
+  onClick={toggleTheme}
+>
+  {theme === "light"
+    ? "🌙 Dark Mode"
+    : "☀️ Light Mode"}
+</button>
           <div className="dash-profile">
 
     <div className="profile-avatar">
@@ -97,7 +105,7 @@ const DashboardLayout = () => {
 </div>
         </header>
 
-        <main className="dash-content">
+        <main className={`dash-content ${theme}`}>
           <Outlet />
         </main>
       </div>

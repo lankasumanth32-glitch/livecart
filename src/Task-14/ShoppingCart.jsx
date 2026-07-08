@@ -111,6 +111,8 @@ const removeItem = (id) => {
   setCart(updatedCart);
 
 };
+
+//handlecheckout
 const handleCheckout = () => {
 
   if (cart.length === 0) {
