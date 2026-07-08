@@ -1,16 +1,20 @@
+import { useContext } from "react";
+import { ThemeContext } from "../context/ThemeContext";
+
 const ProductModal = ({
   product,
   setSelectedProduct,
   addToCart,
 }) => {
 
-if (!product) return null;
+  const { theme } = useContext(ThemeContext);
+
+  if (!product) return null;
 
   return (
-
     <div className="modal-overlay">
 
-      <div className="modal">
+      <div className={`modal ${theme}`}>
 
         <img
           src={product.image}
@@ -36,28 +40,20 @@ if (!product) return null;
           <strong>Status :</strong> In Stock
         </p>
 
-        <p>
-          {product.description}
-        </p>
+        <p>{product.description}</p>
 
-        <button
-          onClick={() => addToCart(product)}
-        >
+        <button onClick={() => addToCart(product)}>
           Add To Cart
         </button>
 
-        <button
-          onClick={() => setSelectedProduct(null)}
-        >
+        <button onClick={() => setSelectedProduct(null)}>
           Close
         </button>
 
       </div>
 
     </div>
-
   );
-
 };
 
 export default ProductModal;

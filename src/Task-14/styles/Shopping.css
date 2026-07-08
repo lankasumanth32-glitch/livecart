@@ -706,3 +706,25 @@
 .dark .shopping-header svg {
   color: #60a5fa;
 }
+/* Dark Mode Product Modal */
+
+.modal.dark{
+    background:#1f2937;
+    color:white;
+}
+
+.modal.dark h2,
+.modal.dark p,
+.modal.dark strong{
+    color:white;
+}
+
+.modal.dark button{
+    background:#2563eb;
+    color:white;
+}
+
+.modal.dark .modal-image{
+    background:white;
+    border-radius:10px;
+}

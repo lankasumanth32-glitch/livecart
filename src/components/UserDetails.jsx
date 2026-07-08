@@ -3,7 +3,12 @@ import { useNavigate, useParams } from "react-router-dom";
 
 import { getUserById } from "../services/userService";
 
+import { useContext } from "react";
+import { ThemeContext } from "../context/ThemeContext";
+
+
 const UserDetails = () => {
+  const { theme } = useContext(ThemeContext);
 
   const { id } = useParams();
 
@@ -49,17 +54,11 @@ const UserDetails = () => {
   }
 
   return(
+   <div className={`details-container ${theme}`}>
 
-    <div className="user-details-card">
+      
 
-      <button
-      className="back-btn"
-      onClick={()=>navigate("/users")}
-      >
-        ← Back
-      </button>
-
-      <div className="user-details-card">
+      
 
   <button
     className="back-btn"
@@ -116,7 +115,7 @@ const UserDetails = () => {
   </div>
 
 </div>
-</div>
+
 
   );
 

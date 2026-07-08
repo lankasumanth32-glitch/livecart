@@ -354,6 +354,46 @@ margin-right: 20px;
     padding:35px;
     box-shadow:0 10px 30px rgba(0,0,0,.08);
 }
+/* ========================= */
+/* USER DETAILS - DARK MODE */
+/* ========================= */
+
+.details-container.dark{
+    background:#111827;
+    min-height:100vh;
+    padding:30px;
+}
+
+.details-container.dark .user-details-card{
+    background:#1f2937;
+    color:white;
+}
+
+.details-container.dark .user-info h2{
+    color:white;
+}
+
+.details-container.dark .user-info p{
+    color:#d1d5db;
+}
+
+.details-container.dark .detail-box{
+    background:#374151;
+    border-left:5px solid #60a5fa;
+}
+
+.details-container.dark .detail-box h4{
+    color:#60a5fa;
+}
+
+.details-container.dark .detail-box p{
+    color:white;
+}
+
+.details-container.dark .back-btn{
+    background:#2563eb;
+    color:white;
+}
 
 .user-header{
     display:flex;
@@ -886,7 +926,39 @@ S
      opacity:.9;
 }
 
+/* User Details */
 
+.user-details.dark{
+    background:#111827;
+    color:#ffffff;
+}
+
+.user-details.dark h1,
+.user-details.dark h2,
+.user-details.dark h3,
+.user-details.dark p,
+.user-details.dark span{
+    color:#ffffff;
+}
+
+.user-details.dark .details-card{
+    background:#1f2937;
+    color:white;
+    border:1px solid #374151;
+}
+
+.user-details.dark .details-box{
+    background:#1f2937;
+    color:white;
+}
+
+.user-details.dark a{
+    color:#60a5fa;
+}
+.details-container.dark{
+    background:#111827;
+    color:white;
+}
 
 
 
@@ -992,7 +1064,7 @@ S
 
 
 
-.um-table tbody tr{
+/* .um-table tbody tr{
     transition: all 0.3s ease;
     cursor: pointer;
 }
@@ -1005,4 +1077,44 @@ S
 
 .dark .um-table tbody tr:hover{
     background-color: #2b3448;
+} */
+ /* Light */
+
+.details-container{
+    background:#f4f7fc;
+    min-height:100vh;
+    color:#1e293b;
+}
+
+/* Dark */
+
+.details-container.dark{
+    background:#111827;
+    color:#fff;
+}
+
+.details-container.dark .user-header{
+    background:#1f2937;
+}
+
+.details-container.dark .detail-box{
+    background:#1f2937;
+    color:white;
+    border:1px solid #374151;
+}
+
+.details-container.dark h2,
+.details-container.dark h4,
+.details-container.dark p{
+    color:white;
+}
+
+.details-container.dark .back-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.details-container.dark .user-avatar{
+    background:#2563eb;
+    color:white;
 }
