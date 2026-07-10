@@ -24,13 +24,19 @@ const DashboardHome = () => {
   isOpen={isModalOpen}
   onClose={() => setIsModalOpen(false)}
 >
-  <h2>Enterprise Dashboard</h2>
+  <h2>Dashboard Overview</h2>
 
-  <p>Welcome Sumanth 👋</p>
+<p>
+  Welcome back, Sumanth!
+</p>
 
-  <p>This dashboard helps manage users efficiently.</p>
+<p>
+  Monitor employees, track system activity, and manage your organization from one centralized dashboard.
+</p>
 
-  <p>React Reusable Modal Demo</p>
+<p>
+  Use the sidebar to access Users, Profile, Settings, and other management tools.
+</p>
 </Modal>
       </div>
 
