@@ -1,0 +1,104 @@
+/* 
+   Overlay
+ */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(3px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+/* 
+   Common Modal Box
+ */
+
+.modal-content {
+  width: 450px;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(223, 215, 215, 0.877);
+}
+
+/* 
+   Light Theme
+ */
+
+.light .modal-content {
+  background: white;
+  color: #222;
+}
+
+
+/* 
+   Heading
+*/
+
+.modal-content h2 {
+  margin-bottom: 15px;
+}
+
+/* 
+   Paragraph
+ */
+
+.modal-content p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* 
+   Button
+ */
+
+.modal-content button {
+  margin-top: 20px;
+
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: royalblue;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.modal-content button:hover {
+  background: #1d4ed8;
+}
+
+.modal-content button {
+  margin-top: 20px;
+  margin-right: 10px;
+
+  padding: 10px 18px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: royalblue;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal-content button:last-child {
+  margin-right: 0;
+}

@@ -56,6 +56,11 @@
     width:100%;
     height:220px;
     object-fit:contain;
+     cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.product-image:hover {
+  transform: scale(1.05);
 }
 
 .product-card h3{

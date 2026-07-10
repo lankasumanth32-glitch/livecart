@@ -1118,3 +1118,31 @@ S
     background:#2563eb;
     color:white;
 }
+
+
+
+
+
+.about-btn {
+  margin-top: 15px;
+  padding: 10px 18px;
+
+  background-color: #2563eb;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background-color: #FF7F50;
+}
+
+

@@ -13,10 +13,11 @@ const ProductCard = ({
   </span>
 
   <img
-    src={product.image}
-    alt={product.name}
-    className="product-image"
-  />
+  src={product.image}
+  alt={product.name}
+  className="product-image"
+  onClick={() => setSelectedProduct(product)}
+/>
 
   <h2>{product.name}</h2>
 

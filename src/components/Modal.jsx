@@ -1,0 +1,27 @@
+import "./Modal.css";
+
+
+function Modal({ isOpen, onClose, children }) {
+  if (!isOpen) {
+    return null;
+  }
+
+ return (
+ <div
+  className="modal-overlay"
+  onClick={(event) => {
+    if (event.target === event.currentTarget) {
+      onClose();
+    }
+  }}
+>
+    <div className="modal-content">
+      {children}
+
+      <button onClick={onClose}>Close</button>
+    </div>
+  </div>
+);
+}
+
+export default Modal;

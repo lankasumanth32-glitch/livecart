@@ -1,6 +1,9 @@
-import "../App.css";
 
+import "../App.css";
+import { useState } from "react";
+import Modal from "./Modal";
 const DashboardHome = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
   return (
     <div className="dashboard-home">
 
@@ -11,7 +14,26 @@ const DashboardHome = () => {
           Welcome to Enterprise User Management Dashboard.
           Monitor your users and application from one place.
         </p>
+       <button
+  className="about-btn"
+  onClick={() => setIsModalOpen(true)}
+>
+  About Dashboard
+</button>
+<Modal
+  isOpen={isModalOpen}
+  onClose={() => setIsModalOpen(false)}
+>
+  <h2>Enterprise Dashboard</h2>
+
+  <p>Welcome Sumanth 👋</p>
+
+  <p>This dashboard helps manage users efficiently.</p>
+
+  <p>React Reusable Modal Demo</p>
+</Modal>
       </div>
+
 
       <div className="dashboard-stats">
 <div className="dashboard-card">

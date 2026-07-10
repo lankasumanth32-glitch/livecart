@@ -7,16 +7,16 @@ import Pagination from "./Pagination";
 import LoadingSpinner from "./LoadingSpinner";
 import ErrorMessage from "./ErrorMessage";
 
-
+import Modal from "./Modal";
 import "../App.css";
 
 
 
 const UserManagement = () => {
-  // -----------------------------
+ 
   // State Management
-  // -----------------------------
-
+  
+const [selectedUser, setSelectedUser] = useState(null);
   const [users, setUsers] = useState([]);
 
   const [loading, setLoading] = useState(true);
@@ -75,9 +75,9 @@ useEffect(() => {
     );
   });
 
-  // -----------------------------
+  
   // Custom Pagination
-  // -----------------------------
+  
 
   const totalPages = Math.ceil(filteredUsers.length / usersPerPage);
 
@@ -101,9 +101,9 @@ useEffect(() => {
 
   const endUser = Math.min(indexOfLastUser, totalUsers);  
 
-  // -----------------------------
+  
   // Retry
-  // -----------------------------
+  
 
   const handleRetry = () => {
     fetchUsers();
@@ -112,7 +112,7 @@ useEffect(() => {
 
 
   
-   return (
+   return ( 
   <div className="um-container">
 
     <div className="um-header">
@@ -172,7 +172,10 @@ useEffect(() => {
           <SearchBar onSearch={handleSearch} />
         </div>
 
-        <UserTable users={currentUsers} />
+        <UserTable
+  users={currentUsers}
+  setSelectedUser={setSelectedUser}
+/>
 
         {filteredUsers.length > 0 && (
           <Pagination
@@ -190,9 +193,39 @@ useEffect(() => {
         )}
       </>
     )}
+    <Modal
+  isOpen={selectedUser !== null}
+  onClose={() => setSelectedUser(null)}
+>
+  {selectedUser && (
+    <>
+      <h2>{selectedUser.name}</h2>
+
+      <p>
+        <strong>Email:</strong> {selectedUser.email}
+      </p>
+
+      <p>
+        <strong>Phone:</strong> {selectedUser.phone}
+      </p>
+
+      <p>
+        <strong>Company:</strong> {selectedUser.company?.name}
+      </p>
+
+      <p>
+        <strong>City:</strong> {selectedUser.address?.city}
+      </p>
+
+      <p>
+        <strong>Website:</strong> {selectedUser.website}
+      </p>
+    </>
+  )}
+</Modal>
 
   </div>
 );
-};
 
+};
 export default UserManagement;
