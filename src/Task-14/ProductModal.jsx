@@ -42,9 +42,14 @@ const ProductModal = ({
 
     <p>{product.description}</p>
 
-    <button onClick={() => addToCart(product)}>
-      Add To Cart
-    </button>
+    <button
+  onClick={() => {
+    addToCart(product);
+    setSelectedProduct(null);
+  }}
+>
+  Add To Cart
+</button>
   </Modal>
 );
 };
