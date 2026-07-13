@@ -1146,3 +1146,102 @@ S
 }
 
 
+
+.profile-input {
+  width: 100%;
+  padding: 12px 15px;
+
+  margin-top: 8px;
+  margin-bottom: 15px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: all 0.3s ease;
+
+  box-sizing: border-box;
+}
+
+.profile-input:focus {
+  border-color: royalblue;
+  box-shadow: 0 0 8px rgba(65, 105, 225, 0.3);
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: #222;
+  text-align: center;
+}
+
+
+
+.profile-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 10px 22px;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.save-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #1d4ed8;
+}
+
+.cancel-btn {
+  background: #e5e7eb;
+  color: #222;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
+
+
+
+.dark .profile-input {
+  background: #2d3748;
+  color: white;
+
+  border: 1px solid #4a5568;
+}
+
+.dark .profile-input::placeholder {
+  color: #cbd5e1;
+}
+
+.dark .modal-content h2 {
+  color: white;
+}
+
+.dark .cancel-btn {
+  background: #4b5563;
+  color: white;
+}
+
+.dark .cancel-btn:hover {
+  background: #6b7280;
+}
